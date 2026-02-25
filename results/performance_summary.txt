@@ -1,0 +1,19 @@
+
+INCREMENTAL LEARNING SYSTEM - FINAL SUMMARY
+Generated: 2026-02-24 18:27:41
+
+Best System: Rf Optimized
+Overall Improvement: 45.0%
+Average RMSE (after drift): 15.37 MW
+
+All Systems Tested:
+
+Linear Optimized:
+  After-drift RMSE: 19.73 MW
+  Improvement: +29.4%
+  Retraining events: 2
+
+Rf Optimized:
+  After-drift RMSE: 15.37 MW
+  Improvement: +45.0%
+  Retraining events: 2
